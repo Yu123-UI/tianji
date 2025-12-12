@@ -1,0 +1,13 @@
+function [] = switch(n)
+   n = input('please one num\n')
+   switch n
+       case -1
+           diap('-1\n')
+       case 0
+           disp('the 0\n')
+       case 1
+           disp('the 1\n')
+       otherwise
+           disp('ot')
+end
+
